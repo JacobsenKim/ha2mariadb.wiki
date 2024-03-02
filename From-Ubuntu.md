@@ -1,14 +1,34 @@
-# PC with Ubuntu.
+# From Ubuntu.
 
-- Make backup of homeassistant and save the file to ~/ha2mariadb folder 
 
-- Unpack home-assistant_v2.db file to this ~/ha2mariadb/ then from the same folder:
+# Get the latest script, type or copy in to terminal.
+
+```
+wget https://github.com/JacobsenKim/ha2mariadb/archive/refs/heads/main.zip
+```
+```
+unzip main.zip
+```
+```
+rm main.zip
+```
+```
+mv ./ha2mariadb-main/ha2mariadb ./ha2mariadb
+```
+```
+cd ./ha2mariadb
+```
+
+
+- Make backup of homeassistant and save the file to `~/ha2mariadb/` folder 
+
+- Unpack `home-assistant_v2.db` file to this `~/ha2mariadb/` folder, then from the same folder:
 
 # If one dont have "sqlite3" then one need to install it
 ```
 $ sudo apt install sqlite3 -y
 ```
-# First one need to do a dump of the sqlight3 db to sql so one can work with sql.
+# First do a dump of the `home-assistant_v2.db` to `sqlite3_dbfile_.dump.sql` so one can work with sql.
 
 ```
 cd ~/ha2mariadb/
@@ -30,13 +50,13 @@ sqlite3 home-assistant_v2.db .dump > sqlite3_dbfile_.dump.sql
 ```
  $ ./sql_import_remote.sh your_db_IP
 ```
- It will promt for PASSWORD to the mariaDB (DB name: homeassistant user: homeassistant)
+ It will promt for PASSWORD to the mariaDB (DB name: `homeassistant` user: `homeassistant`)
 
-First time one press Y to see the numbers, next time one press n
+First time one press `Y` to see the numbers, next time one press `n`
 
 Follow the description to finish the import.
 
-Last remove the # in configuration.yaml
+Last remove the `#` in configuration.yaml
 
 ```
 recorder:
