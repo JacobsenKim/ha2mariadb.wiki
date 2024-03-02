@@ -7,9 +7,7 @@ sudo apt update -y
 ```
 ```
 wget https://github.com/JacobsenKim/ha2mariadb/archive/refs/heads/main.zip && unzip main.zip && rm main.zip && mv ./ha2mariadb-main/ha2mariadb ./ha2mariadb && cd ./ha2mariadb
-
 ```
-
 - Make backup of homeassistant and save the file to `~/ha2mariadb/` folder 
 
 - Unpack `home-assistant_v2.db` file to this `~/ha2mariadb/` folder, then from the same folder:
@@ -17,6 +15,10 @@ wget https://github.com/JacobsenKim/ha2mariadb/archive/refs/heads/main.zip && un
 # 💡 If one dont have `sqlite3` then one need to install it
 ```
 sudo apt install sqlite3 -y
+```
+# 💡 If one dont have `mariadb-client` then one need to install it
+```
+sudo apt install mariadb-client -y
 ```
 # Now do a dump of the `home-assistant_v2.db` to `sqlite3_dbfile_.dump.sql` so one can work with sql.
 
@@ -29,12 +31,6 @@ chmod +x grep_sql_data.sh
 ```
 ```
 ./grep_sql_data.sh sqlite3_dbfile_.dump.sql
-```
-
-# 💡 If one dont have `mariadb-client` then one need to install it
-
-```
-sudo apt install mariadb-client -y
 ```
 
 # Import remote to homeassistant
