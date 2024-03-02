@@ -40,19 +40,19 @@ sqlite3 home-assistant_v2.db .dump > sqlite3_dbfile_.dump.sql
 ```
 # Clean and split big files.
 ```
- $ chmod +x grep_sql_data.sh
+chmod +x grep_sql_data.sh
 ```
 ```
- $ ./grep_sql_data.sh sqlite3_dbfile_.dump.sql
+./grep_sql_data.sh sqlite3_dbfile_.dump.sql
 ```
 # Import remote to homeassistant
 
  Now import the files to our homeassistant mariaDB (DB name: homeassistant user: homeassistant)
 ```
- $ chmod +x sql_import_remote.sh
+chmod +x sql_import_remote.sh
 ```
 ```
- $ ./sql_import_remote.sh your_db_IP
+./sql_import_remote.sh your_db_IP
 ```
  It will promt for PASSWORD to the mariaDB (DB name: `homeassistant` user: `homeassistant`)
 
