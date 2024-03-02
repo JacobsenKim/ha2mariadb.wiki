@@ -6,23 +6,6 @@
 sudo apt update -y
 ```
 ```
-wget https://github.com/JacobsenKim/ha2mariadb/archive/refs/heads/main.zip
-```
-```
-unzip main.zip
-```
-```
-rm main.zip
-```
-```
-mv ./ha2mariadb-main/ha2mariadb ./ha2mariadb
-```
-```
-cd ./ha2mariadb
-```
-# Or this command will execute each command one after the other, only if the previous command succeeds.
-
-```
 wget https://github.com/JacobsenKim/ha2mariadb/archive/refs/heads/main.zip && unzip main.zip && rm main.zip && mv ./ha2mariadb-main/ha2mariadb ./ha2mariadb && cd ./ha2mariadb
 
 ```
