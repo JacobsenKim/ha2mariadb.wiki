@@ -35,3 +35,15 @@ sqlite3 home-assistant_v2.db .dump > sqlite3_dbfile_.dump.sql
 First time one press Y to see the numbers, next time one press n
 
 Follow the description to finish the import.
+
+Last remove the # in configuration.yaml
+
+```
+recorder:
+    purge_keep_days: 10 # default is 10
+    db_url: mysql://homeassistant:DB_PASSWORD_HERE@core-mariadb/homeassistant?charset=utf8mb4
+```
+
+Restart homeassistant, and one is now merge to mariaDB, check youre energy stats and history.
+
+# Remember to make backup from phpmyadmin or with some script to make sure you always have a fresh backup of mariaDB.
