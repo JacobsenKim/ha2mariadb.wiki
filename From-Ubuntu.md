@@ -14,11 +14,11 @@ wget https://github.com/JacobsenKim/ha2mariadb/archive/refs/heads/main.zip && un
 
 - Unpack `home-assistant_v2.db` file to this `~/ha2mariadb/` folder, then from the same folder:
 
-# If one dont have `sqlite3` then one need to install it
+# 💡 If one dont have `sqlite3` then one need to install it
 ```
 sudo apt install sqlite3 -y
 ```
-# First do a dump of the `home-assistant_v2.db` to `sqlite3_dbfile_.dump.sql` so one can work with sql.
+# Now do a dump of the `home-assistant_v2.db` to `sqlite3_dbfile_.dump.sql` so one can work with sql.
 
 ```
 sqlite3 home-assistant_v2.db .dump > sqlite3_dbfile_.dump.sql
@@ -31,7 +31,7 @@ chmod +x grep_sql_data.sh
 ./grep_sql_data.sh sqlite3_dbfile_.dump.sql
 ```
 
-# If one dont have `mariadb-client` then one need to install it
+# 💡 If one dont have `mariadb-client` then one need to install it
 
 ```
 sudo apt install mariadb-client -y
@@ -62,4 +62,4 @@ recorder:
 
 Restart homeassistant, and one is now merge to mariaDB, check youre energy stats and history.
 
-# Remember to make backup from phpmyadmin or with some script to make sure you always have a fresh backup of mariaDB.
+# 💡 Remember to make backup from phpmyadmin or with some script to make sure you always have a fresh backup of mariaDB.
