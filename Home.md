@@ -39,8 +39,8 @@ Now the DB is created in mariaDB and Homeassistant dont write to it.
 
 
 
-One can now move to linus, i used
+One can now move to linux, i used
 
 # [PC with Ubuntu](https://github.com/JacobsenKim/ha2mariadb/wiki/From-Ubuntu).
 
-# If you know how to do on Windows and mac, fell free to drop a guide in the [Discussions](https://github.com/JacobsenKim/ha2mariadb/discussions/categories/ideas), and i will update the Wiki
+If you know how to do on Windows and mac, fell free to drop a guide in the [Discussions](https://github.com/JacobsenKim/ha2mariadb/discussions/categories/ideas), and i will update the Wiki
