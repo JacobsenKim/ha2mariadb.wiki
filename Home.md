@@ -2,7 +2,7 @@
 
 Welcome to the ha2mariadb wiki!
 
-# This need to wipe the mariaDB to work, so if you have run on mariaDB for some time and want to merge some old sqlight DB this wont work.
+# 💡💡💡This need to wipe the mariaDB to work, so if you have run on mariaDB for some time and want to merge some old sqlight DB this wont work.
 
 Install mariaDB in homeassistant, use homeassistant as username and databasename and remember to open port 3306.
 
@@ -43,8 +43,8 @@ One can now move to linux, i used
 
 # [Ubuntu](https://github.com/JacobsenKim/ha2mariadb/wiki/From-Ubuntu):
 
-mariadb-client cant download to Ubuntu Live-DVD so one cant use Live-DVD.
+💡 mariadb-client cant download to Ubuntu Live-DVD so one cant use Live-DVD.
 
 # Windows and mac:
 
-If you know how to do on Windows and mac, fell free to drop a guide in the [Discussions](https://github.com/JacobsenKim/ha2mariadb/discussions/categories/ideas), and i will update the Wiki
+💡 If you know how to do on Windows and mac, fell free to drop a guide in the [Discussions](https://github.com/JacobsenKim/ha2mariadb/discussions/categories/ideas), and i will update the Wiki
