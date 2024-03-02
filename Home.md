@@ -41,7 +41,7 @@ Now the DB is created in mariaDB and Homeassistant dont write to it.
 
 One can now move to linux, i used
 
-# [PC with Ubuntu](https://github.com/JacobsenKim/ha2mariadb/wiki/From-Ubuntu).
+# [PC with Ubuntu](https://github.com/JacobsenKim/ha2mariadb/wiki/From-Ubuntu):
 
 mariadb-client cant download to Ubuntu Live-DVD so one cant use Live-DVD.
 
