@@ -11,7 +11,8 @@ $ sudo apt install sqlite3 -y
 - Make backup of homeassistant and save the file to ha2mariadb folder 
 - Unpack home-assistant_v2.db file to this ~/home/ha2mariadb/ then from the same folder:
 ```
- $ sqlite3 home-assistant_v2.db .dump > sqlite3_dbfile_.dump.sql
+cd ~/ha2mariadb/
+sqlite3 home-assistant_v2.db .dump > sqlite3_dbfile_.dump.sql
 ```
 # Clean and split big files.
 ```
