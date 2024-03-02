@@ -24,7 +24,7 @@ recorder:
     db_url: mysql://homeassistant:DB_PASSWORD_HERE@core-mariadb/homeassistant?charset=utf8mb4
 ```
 
- Restart Homeassistant and let it run for 5-10 min. then `#` infront of the code in configuration.yaml like below
+ Restart Homeassistant and let it run for 5-10 min. then add `#` infront of the code in configuration.yaml like below
 
 ```
 recorder:
@@ -32,7 +32,7 @@ recorder:
 #    db_url: mysql://homeassistant:DB_PASSWORD_HERE@core-mariadb/homeassistant?charset=utf8mb4
 ```
 
-Then restart Homeassistant.
+Save and then restart Homeassistant.
 
 💡 Now the DB is created in mariaDB and Homeassistant dont write to it, now we can wipe the data from DB and import our sqlite3 DB to Maria.
 
