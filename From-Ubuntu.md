@@ -1,7 +1,10 @@
 # From Ubuntu.
 
 
-# 💡 Get the latest script, open terminal `(Ctrl + Alt + T)` and type or copy in.
+# 💡 Get the latest script, open terminal and type or copy in.
+
+To open terminal press `(Ctrl + Alt + T)` on keyboard.
+
 ```
 sudo apt update -y
 ```
