@@ -6,6 +6,10 @@ Welcome to the ha2mariadb wiki!
 
 Install mariaDB in homeassistant, use homeassistant as username and databasename and remember to open port 3306.
 
+![Skærmbillede fra 2024-03-02 20-27-13_2](https://github.com/JacobsenKim/ha2mariadb/assets/157890151/89f1b920-ce62-4abc-ba77-6ec78e09c782)
+
+
+
 Install phpmyadmin.
 
 Start mariaDB and phpmyadmin
@@ -18,7 +22,7 @@ recorder:
     db_url: mysql://homeassistant:DB_PASSWORD_HERE@core-mariadb/homeassistant?charset=utf8mb4
 ```
 
- Restart Homeassistant and let it run for 10-15 min. then # infront of the code in configuration.yaml like below
+ Restart Homeassistant and let it run for 5-10 min. then # infront of the code in configuration.yaml like below
 
 ```
 recorder:
@@ -28,7 +32,14 @@ recorder:
 
 Then restart Homeassistant.
 
-Now the DB is created in mariaDB and Homeassistant dont write to it, one can now move to linus, i used
+Now the DB is created in mariaDB and Homeassistant dont write to it.
+
+
+![Skærmbillede fra 2024-03-02 20-35-07](https://github.com/JacobsenKim/ha2mariadb/assets/157890151/7d841302-d1e4-4c61-91e4-5c366114078e)
+
+
+
+One can now move to linus, i used
 
 # [PC with Ubuntu](https://github.com/JacobsenKim/ha2mariadb/wiki/PC-with-Ubuntu).
 
