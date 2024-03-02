@@ -32,11 +32,10 @@ recorder:
 
 Then restart Homeassistant.
 
-Now the DB is created in mariaDB and Homeassistant dont write to it.
+💡 Now the DB is created in mariaDB and Homeassistant dont write to it, now we can wipe the data from DB and import our sqlite3 DB to Maria.
 
 
 ![Skærmbillede fra 2024-03-02 20-35-07](https://github.com/JacobsenKim/ha2mariadb/assets/157890151/7d841302-d1e4-4c61-91e4-5c366114078e)
-
 
 
 One can now move to linux, i used
@@ -47,4 +46,4 @@ One can now move to linux, i used
 
 # Windows and mac:
 
-💡 If one know how to do on Windows and mac, fell free to drop a guide in the [Discussions](https://github.com/JacobsenKim/ha2mariadb/discussions/categories/ideas), and i will update the Wiki
+💡 If one know how to do the last part on Windows and/or mac, fell free to drop a guide in the [Discussions](https://github.com/JacobsenKim/ha2mariadb/discussions/categories/ideas), and i will update the Wiki
