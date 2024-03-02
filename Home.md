@@ -22,7 +22,7 @@ recorder:
     db_url: mysql://homeassistant:DB_PASSWORD_HERE@core-mariadb/homeassistant?charset=utf8mb4
 ```
 
- Restart Homeassistant and let it run for 5-10 min. then # infront of the code in configuration.yaml like below
+ Restart Homeassistant and let it run for 5-10 min. then `#` infront of the code in configuration.yaml like below
 
 ```
 recorder:
