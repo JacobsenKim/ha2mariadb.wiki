@@ -2,13 +2,15 @@
 
 Welcome to the ha2mariadb wiki!
 
-# 💡💡💡This need to wipe all data in mariaDB to work, so if you have run on mariaDB for some time and want to merge some old sqlight3 DB and at the same time keep the data you have in mariadb, this wont work.
+# 💡💡This need to wipe all data in mariaDB to work💡💡
+
+So if you have run on mariaDB for some time and want to merge some old sqlight3 DB and at the same time keep the data you have in mariadb, **this wont work**.
+
+# First:
 
 Install mariaDB in homeassistant, use homeassistant as username and databasename and remember to open port 3306.
 
 ![Skærmbillede fra 2024-03-02 20-27-13_2](https://github.com/JacobsenKim/ha2mariadb/assets/157890151/89f1b920-ce62-4abc-ba77-6ec78e09c782)
-
-
 
 Install phpmyadmin.
 
