@@ -1,7 +1,7 @@
 # From Ubuntu.
 
 
-# Get the latest script, open terminal and type or copy in.
+# 💡 Get the latest script, open terminal and type or copy in.
 ```
 sudo apt update -y
 ```
