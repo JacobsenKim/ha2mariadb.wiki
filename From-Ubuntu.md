@@ -2,7 +2,9 @@
 
 
 # Get the latest script, open terminal and type or copy in.
-
+```
+sudo apt update -y
+```
 ```
 wget https://github.com/JacobsenKim/ha2mariadb/archive/refs/heads/main.zip
 ```
@@ -29,7 +31,7 @@ wget https://github.com/JacobsenKim/ha2mariadb/archive/refs/heads/main.zip && un
 
 - Unpack `home-assistant_v2.db` file to this `~/ha2mariadb/` folder, then from the same folder:
 
-# If one dont have "sqlite3" then one need to install it
+# If one dont have `sqlite3` then one need to install it
 ```
 sudo apt install sqlite3 -y
 ```
@@ -45,6 +47,13 @@ chmod +x grep_sql_data.sh
 ```
 ./grep_sql_data.sh sqlite3_dbfile_.dump.sql
 ```
+
+# If one dont have `mariadb-client` then one need to install it
+
+```
+sudo apt install mariadb-client -y
+```
+
 # Import remote to homeassistant
 
  Now import the files to our homeassistant mariaDB (DB name: homeassistant user: homeassistant)
