@@ -48,7 +48,7 @@ First time one press `Y` to see the numbers, next time one press `n`
 
 Follow the description to finish the import.
 
-Last remove the `#` in configuration.yaml
+Last remove the `#` in configuration.yaml and save.
 
 ```
 recorder:
