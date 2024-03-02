@@ -31,12 +31,11 @@ wget https://github.com/JacobsenKim/ha2mariadb/archive/refs/heads/main.zip && un
 
 # If one dont have "sqlite3" then one need to install it
 ```
-$ sudo apt install sqlite3 -y
+sudo apt install sqlite3 -y
 ```
 # First do a dump of the `home-assistant_v2.db` to `sqlite3_dbfile_.dump.sql` so one can work with sql.
 
 ```
-cd ~/ha2mariadb/
 sqlite3 home-assistant_v2.db .dump > sqlite3_dbfile_.dump.sql
 ```
 # Clean and split big files.
