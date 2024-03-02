@@ -43,4 +43,6 @@ One can now move to linux, i used
 
 # [PC with Ubuntu](https://github.com/JacobsenKim/ha2mariadb/wiki/From-Ubuntu).
 
+mariadb-client cant download to Ubuntu Live-DVD so one cant use Live-DVD.
+
 If you know how to do on Windows and mac, fell free to drop a guide in the [Discussions](https://github.com/JacobsenKim/ha2mariadb/discussions/categories/ideas), and i will update the Wiki
