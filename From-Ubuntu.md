@@ -58,4 +58,4 @@ recorder:
 
 Restart homeassistant, and one is now merge to mariaDB, check youre energy stats and history.
 
-# 💡 Remember to make backup from phpmyadmin or with some script to make sure you always have a fresh backup of mariaDB.
+# 💡 Remember to make backup from phpmyadmin or with some script, to make sure always have a fresh backup of mariaDB.
