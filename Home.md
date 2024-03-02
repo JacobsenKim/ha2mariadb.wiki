@@ -8,6 +8,26 @@ Install mariaDB in homeassistant, use homeassistant as username and database nam
 
 Install phpmyadmin.
 
-Start mariaDB and phpmyadmin and let it run for 10-15 min. then # infront of the code in configuration.yaml and restart Homeassistant.
+Start mariaDB and phpmyadmin
 
-Now the DB is created in mariaDB and Homeassistant dont write to it, one can now move to linus, i used [PC with Ubuntu](https://github.com/JacobsenKim/ha2mariadb/wiki/PC-with-Ubuntu).
+In configuration.yaml add (remember to swap out DB_PASSWORD_HERE with youre password)
+
+```
+recorder:
+    purge_keep_days: 10 # default is 10
+    db_url: mysql://homeassistant:DB_PASSWORD_HERE@core-mariadb/homeassistant?charset=utf8mb4
+```
+
+ Restart Homeassistant and let it run for 10-15 min. then # infront of the code in configuration.yaml like below
+
+```
+recorder:
+    purge_keep_days: 10 # default is 10
+#    db_url: mysql://homeassistant:DB_PASSWORD_HERE@core-mariadb/homeassistant?charset=utf8mb4
+```
+
+Then restart Homeassistant.
+
+Now the DB is created in mariaDB and Homeassistant dont write to it, one can now move to linus, i used
+
+# [PC with Ubuntu](https://github.com/JacobsenKim/ha2mariadb/wiki/PC-with-Ubuntu).
