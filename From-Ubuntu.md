@@ -1,7 +1,7 @@
 # From Ubuntu.
 
 
-# Get the latest script, type or copy in to terminal.
+# Get the latest script, open terminal and type or copy in.
 
 ```
 wget https://github.com/JacobsenKim/ha2mariadb/archive/refs/heads/main.zip
@@ -18,7 +18,12 @@ mv ./ha2mariadb-main/ha2mariadb ./ha2mariadb
 ```
 cd ./ha2mariadb
 ```
+# Or this command will execute each command one after the other, only if the previous command succeeds.
 
+```
+wget https://github.com/JacobsenKim/ha2mariadb/archive/refs/heads/main.zip && unzip main.zip && rm main.zip && mv ./ha2mariadb-main/ha2mariadb ./ha2mariadb && cd ./ha2mariadb
+
+```
 
 - Make backup of homeassistant and save the file to `~/ha2mariadb/` folder 
 
