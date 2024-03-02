@@ -32,4 +32,4 @@ Now the DB is created in mariaDB and Homeassistant dont write to it, one can now
 
 # [PC with Ubuntu](https://github.com/JacobsenKim/ha2mariadb/wiki/PC-with-Ubuntu).
 
-# If you know how to do on Windows and mac, fell free to drop a guide in the [Discussions](https://github.com/JacobsenKim/ha2mariadb/discussions).
+# If you know how to do on Windows and mac, fell free to drop a guide in the [Discussions](https://github.com/JacobsenKim/ha2mariadb/discussions/categories/ideas), and i will update the Wiki
