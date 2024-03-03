@@ -1,0 +1,1 @@
+# 🏓 [Discussions](https://github.com/JacobsenKim/ha2mariadb/discussions) :walking: 
