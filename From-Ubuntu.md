@@ -1,13 +1,24 @@
 # From Ubuntu.
 
 
-# 💡 Get the latest script, open terminal and type or copy in.
+# 💡 If one dont have `sqlite3` then one need to install it
 
-To open terminal press `(Ctrl + Alt + T)` on keyboard.
+Open terminal and type or copy in. - To open terminal press `(Ctrl + Alt + T)` on keyboard.
 
 ```
 sudo apt update -y
 ```
+
+```
+sudo apt install sqlite3 -y
+```
+# 💡 If one dont have `mariadb-client` then one need to install it
+```
+sudo apt install mariadb-client -y
+```
+
+# 💡 Get the latest script:
+
 ```
 wget https://github.com/JacobsenKim/ha2mariadb/archive/refs/heads/main.zip && unzip main.zip && rm main.zip && mv ./ha2mariadb-main/ha2mariadb ./ha2mariadb && cd ./ha2mariadb
 ```
