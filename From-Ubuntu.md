@@ -1,6 +1,4 @@
-# From Ubuntu.
-
-Some of the steps take some time on larger data sets, so be patient.
+# Some of the steps take some time on larger data sets, so be patient when importing.
 
 # 💡 If you dont have `sqlite3` then you need to install it
 
@@ -60,12 +58,12 @@ Ill leve an example file from the "today" homeassistant tabel column order, you 
 
 The file name is: a0_homeassistant_schema_tables.sql
 
-💡 If you have an older homeassistant ill advice to use the `a0_homeassistant_custom_tables.sql` and edit the order to match.
+💡 If you have an older homeassistant DB ill advice to use the `a0_homeassistant_custom_tables.sql` and edit the order to match.
 
 
 💡 Make sure the tables column order match the one from youre sqlit3 DB `sqlite3_dbfile_tables_schema.sql`
 
-💡 Make sure the `a0_homeassistant_custom_tables.sql` file is in the output folder before you import, this file will create the Tables for the data set.
+💡 Make sure its the `a0_homeassistant_custom_tables.sql` file in the output folder you edit, this file will create the Tables for the data set.
 
 💡 Dont have `sqlite3_dbfile_tables_schema.sql` in output folder it stays in `ha2mariadb` folder (we dont want to import that file)
 
@@ -103,4 +101,4 @@ Restart homeassistant, and one is now merge to mariaDB, check your energy stats 
 
 # 💡 Remember to make backup from phpmyadmin or with some script, to make sure always have a fresh backup of mariaDB.
 
-You can also remove the port number from mariaDB settings to close the remote acces to mariaDB
+You can also remove the port number from mariaDB settings to close the remote acces to mariaDB if you are not using it any more.
