@@ -72,8 +72,6 @@ chmod +x sql_import_remote.sh
 ```
 It will promt for PASSWORD to the mariaDB (DB name: `homeassistant` user: `homeassistant`)
 
-First time one press `Y` to see the numbers, next time one press `n`
-
 When finish importing the tables and data files, then we need to copy `z9_grep_mysql_importme_last.sql` to the output folder and edit the `12 numbers` to match the one shown when press `Y` after import is finish.
 
 `Save the file` and make the last import.
