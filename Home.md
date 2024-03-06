@@ -20,7 +20,7 @@ Start mariaDB and phpmyadmin
 
 Go to phpmyadmin and make sure there is no data in the homeassistant DB
 
-![Skærmbillede fra 2024-03-06 22-57-36](https://github.com/JacobsenKim/ha2mariadb/assets/157890151/91881e00-6448-4745-b642-37259fe545af)
+![Skærmbillede fra 2024-03-07 00-41-04](https://github.com/JacobsenKim/ha2mariadb/assets/157890151/08ea4d9b-5d9d-4f33-a097-22904be35706)
 
 
 We can now move to linux, i used
