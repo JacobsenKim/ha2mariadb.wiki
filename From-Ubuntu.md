@@ -31,7 +31,12 @@ wget https://github.com/JacobsenKim/ha2mariadb/archive/refs/heads/main.zip && un
 ```
 sqlite3 home-assistant_v2.db .dump > sqlite3_dbfile_.dump.sql
 ```
-# Clean and split big files.
+And let`s dump the Tables schema also to compare the column order is right in the import file.
+```
+sqlite3 home-assistant_v2.db ".schema" > sqlite3_dbfile_tables_schema.sql
+```
+
+# Clean and split big files (only data is in the files).
 ```
 chmod +x grep_sql_data.sh
 ```
@@ -40,24 +45,19 @@ chmod +x grep_sql_data.sh
 ```
 This will create an `output` folder with all files, the split folder is the big files over 50000 lines split in to small files if neded.
 
-💡 Homeassistant have change the table column order over time, so to make sure we have the right column order that fits our data, we need to print out the table data from our homeassistant DB
+The big files is still in the output folder and is the one that is imported.
 
-Install https://sqlitebrowser.org/ and load youre homeassistant_db2 file
+💡 Homeassistant have change the table column order over time, so to make sure we have the right column order that fits our data, we need to use the table data from our homeassistant DB
 
-Click on `Tables` and click on `Print` right abow and print to pdf
+Open in text editor `sqlite3_dbfile_tables_schema.sql`
 
-You can now close sqlitebrowser we dont need it anymore.
-
-![Skærmbillede fra 2024-03-06 20-32-17](https://github.com/JacobsenKim/ha2mariadb/assets/157890151/83c4b96d-1b53-4c1b-b811-5e02c55b8af5)
-
-
-Copy the `a0_homeassistant_costum_tables.sql` to the output folder and open with text editor, and check it match youre pdf file.
+Copy the `a0_homeassistant_costum_tables.sql` to the output folder and open with text editor, and check the column order match youre `sqlite3_dbfile_tables_schema.sql` files column order.
 
 This file match my tables from my homeassistant that i startet 2022-12-01, so you may have to edit it to match your DB.
 
-Make sure the tables column order match the one from youre sqlit3 DB
+Make sure the tables column order match the one from youre sqlit3 DB `sqlite3_dbfile_tables_schema.sql`
 
-Make sure the file is in the output folder before you import, this file will create the Tables for the data.
+Make sure the file is in the output folder before you import, this file will create the Tables for the data set.
 
 # Import remote to homeassistant
 
@@ -79,7 +79,9 @@ When finish importing the tables and data files, then we need to copy `z9_grep_m
 This time we press `n` to show numbers, and the merge from sqlite3 to mariaDB is now complete.
 
 
-Last remove the `#` in configuration.yaml and save.
+Last add to configuration.yaml and save.
+
+Remember to use your password `DB_PASSWORD_HERE`
 
 ```
 recorder:
