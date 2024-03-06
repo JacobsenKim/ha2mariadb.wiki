@@ -23,7 +23,7 @@ Go to phpmyadmin and make sure there is no data in the homeassistant DB
 ![Skærmbillede fra 2024-03-06 22-57-36](https://github.com/JacobsenKim/ha2mariadb/assets/157890151/91881e00-6448-4745-b642-37259fe545af)
 
 
-One can now move to linux, i used
+We can now move to linux, i used
 
 # [Ubuntu](https://github.com/JacobsenKim/ha2mariadb/wiki/From-Ubuntu):
 
