@@ -26,17 +26,17 @@ wget https://github.com/JacobsenKim/ha2mariadb/archive/refs/heads/main.zip && un
 
 - Unpack `home-assistant_v2.db` file to this `~/ha2mariadb/` folder, then from the same folder:
 
-# Now do a dump of the `home-assistant_v2.db` to `sqlite3_dbfile_.dump.sql` so one can work with sql.
+# 💡 Now do a dump of the `home-assistant_v2.db` to `sqlite3_dbfile_.dump.sql` so one can work with sql.
 
 ```
 sqlite3 home-assistant_v2.db .dump > sqlite3_dbfile_.dump.sql
 ```
-And lets dump the Tables schema also to compare the column order is right in the import file `a0_homeassistant_costum_tables.sql`.
+And lets dump the Tables schema also to compare the column order is right in the import file `a0_homeassistant_custom_tables.sql`.
 ```
 sqlite3 home-assistant_v2.db ".schema" > sqlite3_dbfile_tables_schema.sql
 ```
 
-# Clean and split big files (only data is in the files).
+# 💡 Clean and split big files (only data is in the files).
 ```
 chmod +x grep_sql_data.sh
 ```
@@ -47,22 +47,25 @@ This will create an `output` folder with all files, the split folder is the big 
 
 The big files is still in the output folder and is the one that is imported.
 
-💡 Homeassistant have change the table column order over time, so to make sure we have the right column order that fits our data, we need to use the table data from our homeassistant DB
+💡 Homeassistant have change the table column order over time, so to make sure we have the right column order that fits our data, we need to use the table column order from our homeassistant DB
 
 Open in text editor `sqlite3_dbfile_tables_schema.sql`
 
-From the output folder open `a0_homeassistant_costum_tables.sql` with text editor, and check the column order match youre `sqlite3_dbfile_tables_schema.sql` files column order, if not edit the order so it match else the data will end in a wrong column.
+From the output folder open `a0_homeassistant_custom_tables.sql` with text editor, and check the column order match youre `sqlite3_dbfile_tables_schema.sql` files column order, if not edit the order so it match else the data will end in a wrong column.
 
 This file match my tables from my homeassistant that i startet 2022-12-01, so you may have to edit it to match your DB.
-Ill leve an example file from the today homeassistant tabel column order, you might check it out if it match youre tables_schema.
 
-The file name is: 
+Ill leve an example file from the "today" homeassistant tabel column order, you might check it out if it match youre tables_schema.
 
-Make sure the tables column order match the one from youre sqlit3 DB `sqlite3_dbfile_tables_schema.sql`
+But if you have an older homeassistant ill advice to use the `a0_homeassistant_custom_tables.sql` and edit the order to match.
 
-Make sure the `a0_homeassistant_costum_tables.sql` file is in the output folder before you import, this file will create the Tables for the data set.
+The file name is: a0_homeassistant_schema_tables.sql
 
-Dont have `sqlite3_dbfile_tables_schema.sql` in output folder it stays in `ha2mariadb` folder (we dont want to import that file)
+💡 Make sure the tables column order match the one from youre sqlit3 DB `sqlite3_dbfile_tables_schema.sql`
+
+💡 Make sure the `a0_homeassistant_custom_tables.sql` file is in the output folder before you import, this file will create the Tables for the data set.
+
+💡 Dont have `sqlite3_dbfile_tables_schema.sql` in output folder it stays in `ha2mariadb` folder (we dont want to import that file)
 
 # Import remote to homeassistant
 
