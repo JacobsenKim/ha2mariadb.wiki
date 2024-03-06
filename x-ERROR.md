@@ -1,3 +1,7 @@
+# :no_entry: At first check that the `Data` is in the correct order to the `Table` order.
+
+
+
 :no_entry:  ERROR 1062 (23000) at line xx: Duplicate entry
 
 
