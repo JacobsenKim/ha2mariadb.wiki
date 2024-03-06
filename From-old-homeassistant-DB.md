@@ -15,7 +15,7 @@ Check that all tables have the same order as your pdf, else the data will end in
 
 When all is ok save and move it to output folder, this file will then import at first and create the tables that match the data set.
 
-💡 Importent to delete the `a0_grep_empty_all_data.sql` file, it`s only for those with an new DB tables, the file is copy over when run the grep script to clean and split the dump file, and can also be found in the ha2maria folder.
+💡 Importent to delete the `a0_grep_empty_all_data.sql` file from the output folder, it`s only for those with an new DB tables, the file is copy over when run the grep script to clean and split the dump file, and can also be found in the ha2maria folder.
 
 # 💡 Make sure you start with an complete empty DB in mariaDB else this wont work.
 
