@@ -38,10 +38,13 @@ chmod +x grep_sql_data.sh
 ```
 ./grep_sql_data.sh sqlite3_dbfile_.dump.sql
 ```
+This will create an `output` folder with all files, the split folder is the big files over 50000 lines split in to small files.
 
 # Import remote to homeassistant
 
- Now import the files to our homeassistant mariaDB (DB name: homeassistant user: homeassistant)
+💡 This will `import` all .sql files in the `output` folder and move successful imported files to `successful` folder.
+
+Now import the files to our homeassistant mariaDB (DB name: homeassistant user: homeassistant)
 ```
 chmod +x sql_import_remote.sh
 ```
