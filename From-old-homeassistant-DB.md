@@ -15,12 +15,14 @@ Check that all tables have the same order as your pdf, else the data will end in
 
 When all is ok save and move it to output folder, this file will then import at first and create the tables that match the data set.
 
-Make sure you start with an complete empty DB in mariaDB else this wont work.
+Importent to delete the `a0_grep_empty_all_data.sql` file, its only for those with an new DB tables, its copy over when run the grep script to clean and split the dump file, and can be found in the ha2maria folder.
+
+# Make sure you start with an complete empty DB in mariaDB else this wont work.
 
 When finish importing all the files (data), then we need to copy `z9_grep_mysql_importme_last.sql` to the output folder and edit the 12 numbers to match the one shown when press Y after import is finish.
 
 Save the file and make the last import.
 
-This time we press n to show numbers and the merge from sqlite3 to mariaDB is now complete.
+This time we press n to show numbers, and the merge from sqlite3 to mariaDB is now complete.
 
 
