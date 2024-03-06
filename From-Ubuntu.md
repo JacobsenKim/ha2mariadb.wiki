@@ -31,7 +31,7 @@ wget https://github.com/JacobsenKim/ha2mariadb/archive/refs/heads/main.zip && un
 ```
 sqlite3 home-assistant_v2.db .dump > sqlite3_dbfile_.dump.sql
 ```
-And let`s dump the Tables schema also to compare the column order is right in the import file.
+And let`s dump the Tables schema also to compare the column order is right in the import file `a0_homeassistant_costum_tables.sql`.
 ```
 sqlite3 home-assistant_v2.db ".schema" > sqlite3_dbfile_tables_schema.sql
 ```
