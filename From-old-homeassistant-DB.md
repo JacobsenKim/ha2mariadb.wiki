@@ -3,7 +3,7 @@ Homeassistant have change the column place over time, so to make sure we have th
 
 Install https://sqlitebrowser.org/ and load youre homeassistant_db2 file
 
-Click on `Tables`and click on `Print` right abow and print to pdf
+Click on `Tables` and click on `Print` right abow and print to pdf
 
 You can now close sqlitebrowser we dont need it anymore.
 
@@ -19,7 +19,7 @@ Importent to delete the `a0_grep_empty_all_data.sql` file, it`s only for those w
 
 # Make sure you start with an complete empty DB in mariaDB else this wont work.
 
-When finish importing all the files (data), then we need to copy `z9_grep_mysql_importme_last.sql` to the output folder and edit the `12 numbers` to match the one shown when press `Y` after import is finish.
+When finish importing the tables and data files, then we need to copy `z9_grep_mysql_importme_last.sql` to the output folder and edit the `12 numbers` to match the one shown when press `Y` after import is finish.
 
 Save the file and make the last import.
 
