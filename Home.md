@@ -16,7 +16,9 @@ Install phpmyadmin.
 
 Start mariaDB and phpmyadmin
 
-Go to phpmyadmin and make sure the is no data in the homeassistant DB
+# 💡 Make sure you start with an complete empty DB in mariaDB else this wont work.
+
+Go to phpmyadmin and make sure there is no data in the homeassistant DB
 
 ![Skærmbillede fra 2024-03-06 22-57-36](https://github.com/JacobsenKim/ha2mariadb/assets/157890151/91881e00-6448-4745-b642-37259fe545af)
 
