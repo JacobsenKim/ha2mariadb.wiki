@@ -99,6 +99,8 @@ recorder:
     db_url: mysql://homeassistant:DB_PASSWORD_HERE@core-mariadb/homeassistant?charset=utf8mb4
 ```
 
-Restart homeassistant, and one is now merge to mariaDB, check youre energy stats and history.
+Restart homeassistant, and one is now merge to mariaDB, check your energy stats and history.
 
 # 💡 Remember to make backup from phpmyadmin or with some script, to make sure always have a fresh backup of mariaDB.
+
+You can also remove the port number from mariaDB settings to close the remote acces to mariaDB
