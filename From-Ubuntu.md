@@ -1,7 +1,8 @@
 # From Ubuntu.
 
+Some of the steps take some time on larger data sets, so be patient.
 
-# 💡 If one dont have `sqlite3` then one need to install it
+# 💡 If you dont have `sqlite3` then you need to install it
 
 Open terminal and type or copy in. - To open terminal press `(Ctrl + Alt + T)` on keyboard.
 
@@ -12,7 +13,7 @@ sudo apt update -y
 ```
 sudo apt install sqlite3 -y
 ```
-# 💡 If one dont have `mariadb-client` then one need to install it
+# 💡 If you dont have `mariadb-client` then you need to install it
 ```
 sudo apt install mariadb-client -y
 ```
@@ -36,7 +37,7 @@ And lets dump the Tables schema also to compare the column order is right in the
 sqlite3 home-assistant_v2.db ".schema" > sqlite3_dbfile_tables_schema.sql
 ```
 
-# 💡 Clean and split big files (only data is in the files).
+# 💡 Clean and split big files (only data in the files).
 ```
 chmod +x grep_sql_data.sh
 ```
@@ -81,7 +82,7 @@ chmod +x sql_import_remote.sh
 ```
 It will promt for PASSWORD to the mariaDB (DB name: `homeassistant` user: `homeassistant`)
 
-When finish importing the tables and data files, then we need to copy `z9_grep_mysql_importme_last.sql` to the output folder and edit the `12 numbers` to match the one shown when press `Y` after import is finish.
+When finish importing the tables and data files, then we need to copy `z9_grep_mysql_importme_last.sql` from `ha2mariadb` to the `output` folder and edit the `12 numbers` to match the one shown when press `Y` after import is finish.
 
 `Save the file` and make the last import.
 
