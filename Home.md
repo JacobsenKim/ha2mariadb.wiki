@@ -16,28 +16,9 @@ Install phpmyadmin.
 
 Start mariaDB and phpmyadmin
 
-In configuration.yaml add (remember to swap out DB_PASSWORD_HERE with youre password)
+Go to phpmyadmin and make sure the is no data in the homeassistant DB
 
-```
-recorder:
-    purge_keep_days: 10 # default is 10
-    db_url: mysql://homeassistant:DB_PASSWORD_HERE@core-mariadb/homeassistant?charset=utf8mb4
-```
-
- Restart Homeassistant and let it run for 5-10 min. then add `#` infront of the code in configuration.yaml like below
-
-```
-recorder:
-    purge_keep_days: 10 # default is 10
-#    db_url: mysql://homeassistant:DB_PASSWORD_HERE@core-mariadb/homeassistant?charset=utf8mb4
-```
-
-Save and then restart Homeassistant.
-
-💡 Now the DB is created in mariaDB and Homeassistant dont write to it, now we can wipe the data from DB and import our sqlite3 DB to Maria.
-
-
-![Skærmbillede fra 2024-03-02 20-35-07](https://github.com/JacobsenKim/ha2mariadb/assets/157890151/7d841302-d1e4-4c61-91e4-5c366114078e)
+![Skærmbillede fra 2024-03-06 22-57-36](https://github.com/JacobsenKim/ha2mariadb/assets/157890151/91881e00-6448-4745-b642-37259fe545af)
 
 
 One can now move to linux, i used
