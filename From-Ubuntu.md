@@ -57,7 +57,9 @@ This file match my tables from my homeassistant that i startet 2022-12-01, so yo
 
 Make sure the tables column order match the one from youre sqlit3 DB `sqlite3_dbfile_tables_schema.sql`
 
-Make sure the file is in the output folder before you import, this file will create the Tables for the data set.
+Make sure the `a0_homeassistant_costum_tables.sql` file is in the output folder before you import, this file will create the Tables for the data set.
+
+Dont have `sqlite3_dbfile_tables_schema.sql` in output folder it stays in `ha2mariadb` folder (we dont want to import that file)
 
 # Import remote to homeassistant
 
