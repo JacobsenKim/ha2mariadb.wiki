@@ -56,7 +56,7 @@ This file match my tables from my homeassistant that i startet 2022-12-01, so yo
 
 Ill leve an example file from the "today" homeassistant tabel column order, you might check it out if it match youre tables_schema.
 
-The file name is: a0_homeassistant_schema_tables.sql
+The file name is: `a0_homeassistant_schema_tables.sql`
 
 💡 If you have an older homeassistant DB ill advice to use the `a0_homeassistant_custom_tables.sql` and edit the order to match.
 
