@@ -2,6 +2,7 @@
 ```
 chmod +x sql_backup_remote.sh
 ```
+Now open the file with a text editor and make sure the settings is right.
 
 # Create the ~/.backup directory if it doesn't exist
 ```
