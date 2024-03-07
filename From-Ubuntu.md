@@ -101,6 +101,6 @@ Restart homeassistant, and one is now merge to mariaDB, check your energy stats 
 
 # 💡 Remember to make backup from phpmyadmin or with script, to make sure always have a fresh backup of mariaDB.
 
-[Script: sql_backup_remote.sh](https://github.com/JacobsenKim/ha2mariadb/wiki/x-sql-Backup-Remote):
+[Script: sql_backup_remote.sh](https://github.com/JacobsenKim/ha2mariadb/wiki/x-sql_backup_remote.sh):
 
 You can also remove the port number from mariaDB settings to close the remote acces to mariaDB if you are not using it any more.
