@@ -17,9 +17,14 @@ cp sql_backup_remote.sh ~/.backup/sql_backup_remote.sh
 ```
 crontab -e
 ```
+
+Insert at the bottom af the file, and save with ctrl+s then ctrl+x to exit.
 ```
 0 2 * * * $HOME/.backup/sql_backup_remote.sh
 ```
+
+![Skærmbillede fra 2024-03-08 00-35-36](https://github.com/JacobsenKim/ha2mariadb/assets/157890151/d07d5ead-fbc0-4e16-84b3-308faff1e352)
+
 
 # Run the script like this to test:
 ```
