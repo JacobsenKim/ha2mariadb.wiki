@@ -31,8 +31,11 @@ Insert at the bottom af the file, and save with ctrl+s then ctrl+x to exit.
 ```
 ./sql_backup_remote.sh
 ```
+![Skærmbillede fra 2024-03-08 00-43-13](https://github.com/JacobsenKim/ha2mariadb/assets/157890151/1aebb2ab-cd79-4359-8f20-4d217d25adb5)
+
 
 Now every day at 02:00 it will make backup of your homeassistant mariaDB, want more backups just add more jobs to crontab.
 
 Use the `sql_import_remote.sh` to import the backup back to the server, i used homeassistant2 DB on mariaDB to test my backups on.
+
 Just remember to set the DB name in the `sql_import_remote.sh` so you dont over write your live homeassistant DB.
