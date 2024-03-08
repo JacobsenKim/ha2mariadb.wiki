@@ -60,7 +60,7 @@ Press `i` to enter insert mode.
 
 Paste your command.
 ```
-0 2 * * * /bin/bash -c 'mysqldump homeassistant > /homeassistant/sql/$(date +"\%Y-\%m-\%d_\%H-\%M-\%S")-homeassistant.sql'
+0 2 * * * /bin/bash -c 'mysqldump homeassistant > /homeassistant/sql/$(date +'%Y-%m-%d_%H-%M-%S')-homeassistant.sql'
 ```
 Press `Esc` to exit insert mode.
 
