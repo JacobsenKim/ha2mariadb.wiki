@@ -105,8 +105,6 @@ Restart homeassistant, and you are now merge to mariaDB, check your energy stats
 
 You can remove the port number from mariaDB settings to close the remote acces to mariaDB if you are not using it any more.
 
-Find more info about [Optimize Your Home Assistant Database](https://smarthomescene.com/guides/optimize-your-home-assistant-database/); <--------
-
 # Purge and repack the database of MariaDB
 
 The last call-service will purge the entire database and issue a repack command.
@@ -125,3 +123,5 @@ data:
 ```
 
 This made my DB from 3100 MiB to 608 MiB.
+
+Find more info about [Optimize Your Home Assistant Database](https://smarthomescene.com/guides/optimize-your-home-assistant-database/); <--------
