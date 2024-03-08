@@ -41,4 +41,14 @@ Use the `sql_import_remote.sh` to import the backup back to the server, i used h
 Just remember to set the DB name in the `sql_import_remote.sh` so you dont over write your live homeassistant DB.
 
 
+# In homeassistant install `Advanced SSH & Web Terminal`
+
+Make `sql` folder in your `config` folder.
+
+Then from terminal run to backup homeassistant DB.
+```
+mysqldump homeassistant > /homeassistant/sql/"$(date)-homeassistant.sql"
+```
+
+
 [10 other Ways to Automatically & Manually Backup MySQL Database](https://www.jotform.com/blog/how-to-backup-mysql-database/)
