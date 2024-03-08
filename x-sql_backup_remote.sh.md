@@ -14,7 +14,7 @@ mkdir -p ~/.backup
 cp sql_backup_remote.sh ~/.backup/sql_backup_remote.sh
 ```
 
-# You can schedule the script to run daily at 02:00 using cron. Add the following line to your crontab:
+# You can schedule the script to run daily at 02:00 using cron:
 ```
 crontab -e
 ```
