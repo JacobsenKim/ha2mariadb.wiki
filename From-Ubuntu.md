@@ -103,4 +103,21 @@ Restart homeassistant, and one is now merge to mariaDB, check your energy stats 
 
 [Script: sql_backup_remote.sh](https://github.com/JacobsenKim/ha2mariadb/wiki/x-sql_backup_remote.sh):
 
-You can also remove the port number from mariaDB settings to close the remote acces to mariaDB if you are not using it any more.
+You can remove the port number from mariaDB settings to close the remote acces to mariaDB if you are not using it any more.
+
+Find more info about [Optimize Your Home Assistant Database](https://smarthomescene.com/guides/optimize-your-home-assistant-database/);
+
+# Purge and repack the database of MariaDB
+
+The last call-service will purge the entire database and issue a repack command.
+
+Please note that this is a heavy command, which will rebuild the entire database, optimize or recreate the events and states tables.
+
+Use this only if you have slowdown issues.
+
+```
+service: recorder.purge
+data:
+  keep_days: 36
+  repack: true
+```
