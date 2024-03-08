@@ -41,7 +41,7 @@ Use the `sql_import_remote.sh` to import the backup back to the server, i used h
 Just remember to set the DB name in the `sql_import_remote.sh` so you dont over write your live homeassistant DB.
 
 
-# A nother way to make an backup is local, in homeassistant install `Advanced SSH & Web Terminal`
+# A nother way to make a backup is local, in homeassistant install `Advanced SSH & Web Terminal`
 
 Make `sql` folder in your `config` folder.
 
