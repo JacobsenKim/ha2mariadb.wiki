@@ -48,7 +48,9 @@ Make `sql` folder in your `config` folder.
 Then from terminal run to backup homeassistant DB.
 ```
 mysqldump homeassistant > /homeassistant/sql/"$(date)-homeassistant.sql"
+
 ```
+![Skærmbillede 2024-03-08 210107](https://github.com/JacobsenKim/ha2mariadb/assets/157890151/f30c01b1-1429-498b-81f9-7252dd6b1d6d)
 
 
 [10 other Ways to Automatically & Manually Backup MySQL Database](https://www.jotform.com/blog/how-to-backup-mysql-database/)
