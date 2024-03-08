@@ -17,4 +17,4 @@ data:
 
 This made my DB go from 3100 MiB to 608 MiB.
 
-Find more info about [Optimize Your Home Assistant Database](https://smarthomescene.com/guides/optimize-your-home-assistant-database/); <--------
+Find more info about [Optimize Your Home Assistant Database](https://smarthomescene.com/guides/optimize-your-home-assistant-database/) <--------
