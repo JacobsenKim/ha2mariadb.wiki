@@ -93,7 +93,7 @@ Remember to use your password `DB_PASSWORD_HERE`
 
 ```
 recorder:
-    purge_keep_days: 10 # default is 10
+    purge_keep_days: 36 # default is 10
     db_url: mysql://homeassistant:DB_PASSWORD_HERE@core-mariadb/homeassistant?charset=utf8mb4
 ```
 
