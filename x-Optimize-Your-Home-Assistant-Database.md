@@ -1,3 +1,7 @@
+# As always start with making a backup
+
+
+
 # Purge and repack the database of MariaDB
 
 The last call-service will purge the entire database and issue a repack command.
