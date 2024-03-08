@@ -39,3 +39,6 @@ Now every day at 02:00 it will make backup of your homeassistant mariaDB, want m
 Use the `sql_import_remote.sh` to import the backup back to the server, i used homeassistant2 DB on mariaDB to test my backups on.
 
 Just remember to set the DB name in the `sql_import_remote.sh` so you dont over write your live homeassistant DB.
+
+
+[10 other Ways to Automatically & Manually Backup MySQL Database](https://www.jotform.com/blog/how-to-backup-mysql-database/)
