@@ -52,25 +52,6 @@ mysqldump homeassistant > /homeassistant/sql/"$(date +'%Y-%m-%d_%H-%M-%S')-homea
 ```
 ![Skærmbillede 2024-03-08 210107](https://github.com/JacobsenKim/ha2mariadb/assets/157890151/f30c01b1-1429-498b-81f9-7252dd6b1d6d)
 
-If it works now we can setup a cronjob, type
-```
-crontab -e
-```
-Press `i` to enter insert mode.
-
-Paste your command.
-```
-0 2 * * * /bin/bash -c 'mysqldump homeassistant > /homeassistant/sql/$(date +'%Y-%m-%d_%H-%M-%S')-homeassistant.sql'
-```
-Press `Esc` to exit insert mode.
-
-Type `:wq` and press `Enter` to save and exit.
-
-This will save your cron job in crontab and exit VI.
-
-Now look for new files in the sql folder after the time you set (in example its 02:00)
-
-
 
 
 [10 other Ways to Automatically & Manually Backup MySQL Database](https://www.jotform.com/blog/how-to-backup-mysql-database/)
