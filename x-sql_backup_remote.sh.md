@@ -5,6 +5,11 @@ chmod 700 sql_backup_remote.sh
 
 Now open the file with a text editor and make sure the settings is right.
 
+```
+nano sql_backup_remote.sh
+```
+ctrl+s to save, ctrl+x to exit.
+
 # Create the ~/.backup directory if it doesn't exist
 ```
 mkdir -p ~/.backup
