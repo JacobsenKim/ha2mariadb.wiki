@@ -32,8 +32,6 @@ Insert at the bottom af the file, and save with ctrl+s then ctrl+x to exit.
 
 ![Skærmbillede fra 2024-03-08 00-35-36](https://github.com/JacobsenKim/ha2mariadb/assets/157890151/d07d5ead-fbc0-4e16-84b3-308faff1e352)
 
-[More cron schedule expressions](https://crontab.guru/)
-
 # Run the script like this to test:
 ```
 ~/.backup/sql_backup_remote.sh
@@ -42,6 +40,8 @@ Insert at the bottom af the file, and save with ctrl+s then ctrl+x to exit.
 
 
 Now every day at 02:00 it will make backup of your homeassistant mariaDB, want more backups just add more jobs to crontab.
+
+[More cron schedule expressions](https://crontab.guru/)
 
 Use the `sql_import_remote.sh` to import the backup back to the server, i used homeassistant2 DB on mariaDB to test my backups on.
 
