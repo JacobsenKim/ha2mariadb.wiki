@@ -31,7 +31,7 @@ Insert at the bottom af the file, and save with ctrl+s then ctrl+x to exit.
 
 # Run the script like this to test:
 ```
-./sql_backup_remote.sh
+~/.backup/sql_backup_remote.sh
 ```
 ![Skærmbillede fra 2024-03-08 00-43-13](https://github.com/JacobsenKim/ha2mariadb/assets/157890151/1aebb2ab-cd79-4359-8f20-4d217d25adb5)
 
