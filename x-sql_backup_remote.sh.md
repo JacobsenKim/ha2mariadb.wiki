@@ -1,7 +1,8 @@
-# So the script can run
+# Change the permissions of the file sql_backup_remote.sh so that only the owner can read, write and execute to it.
 ```
-chmod +x sql_backup_remote.sh
+chmod 700 sql_backup_remote.sh
 ```
+
 Now open the file with a text editor and make sure the settings is right.
 
 # Create the ~/.backup directory if it doesn't exist
@@ -9,9 +10,9 @@ Now open the file with a text editor and make sure the settings is right.
 mkdir -p ~/.backup
 ```
 
-# Copy the script file to the ~/.backup directory
+# copy the file `sql_backup_remote.sh` to `~/.backup/sql_backup_remote.sh` while preserving its permissions.
 ```
-cp sql_backup_remote.sh ~/.backup/sql_backup_remote.sh
+cp -p sql_backup_remote.sh ~/.backup/sql_backup_remote.sh
 ```
 
 # You can schedule the script to run daily at 02:00 using cron:
