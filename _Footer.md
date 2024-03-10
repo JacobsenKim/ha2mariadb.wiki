@@ -1,1 +1,1 @@
-# 🏓 [Discussions](https://github.com/JacobsenKim/ha2mariadb/discussions) :walking: 
+# 🏓 [Discussions](https://github.com/JacobsenKim/ha2mariadb/discussions) :walking: :walking_man: :walking_woman:
