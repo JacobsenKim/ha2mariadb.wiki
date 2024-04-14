@@ -25,7 +25,9 @@ wget https://github.com/JacobsenKim/ha2mariadb/archive/refs/heads/main.zip && un
 
 - Unpack `home-assistant_v2.db` file to this `~/ha2mariadb/` folder, then from the same folder:
 
-# 💡 Now do a dump of the `home-assistant_v2.db` to `sqlite3_dbfile_.dump.sql` so one can work with sql.
+# 💡 Now do a dump of the
+
+`home-assistant_v2.db` to `sqlite3_dbfile_.dump.sql` so we can work with sql.
 
 ```
 sqlite3 home-assistant_v2.db .dump > sqlite3_dbfile_.dump.sql
