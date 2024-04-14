@@ -25,7 +25,7 @@ mv sql_backup_remote.sh ~/.backup/sql_backup_remote.sh
 crontab -e
 ```
 
-Insert at the bottom af the file, and save with ctrl+s then ctrl+x to exit.
+Insert at the bottom of the file, and save with `ctrl+s` then `ctrl+x` to exit.
 ```
 0 2 * * * $HOME/.backup/sql_backup_remote.sh
 ```
