@@ -32,7 +32,7 @@ wget https://github.com/JacobsenKim/ha2mariadb/archive/refs/heads/main.zip && un
 ```
 sqlite3 home-assistant_v2.db .dump > sqlite3_dbfile_.dump.sql
 ```
-And lets dump the Tables schema also to compare the column order is right in the import file `a0_homeassistant_custom_tables.sql`.
+And lets dump the Tables schema also to compare the column order is right in the import file `a0_homeassistant_schema_43_tables.sql`.
 ```
 sqlite3 home-assistant_v2.db ".schema" > sqlite3_dbfile_tables_schema.sql
 ```
@@ -52,28 +52,19 @@ The big files is still in the output folder and is the one that is imported.
 
 Open in text editor `sqlite3_dbfile_tables_schema.sql`
 
-From the output folder open `a0_homeassistant_custom_tables.sql` with text editor, and check the column order match youre `sqlite3_dbfile_tables_schema.sql` files column order, if not edit the order so it match else the data will end in a wrong column.
-
-This file match my tables from my homeassistant that i startet 2022-12-01, so you may have to edit it to match your DB.
-
-Ill leve an example file from the "today" homeassistant tabel column order, you might check it out if it match youre tables_schema.
-
-The file name is: `a0_homeassistant_schema_tables.sql`
-
-💡 If you have an older homeassistant DB ill advice to use the `a0_homeassistant_custom_tables.sql` and edit the order to match.
-
+From the output folder open `a0_homeassistant_schema_43_tables.sql` with text editor, and check the column order match your `sqlite3_dbfile_tables_schema.sql` files column order, if not edit the order so it match else the data will end in a wrong column.
 
 💡 Make sure the tables column order match the one from youre sqlit3 DB `sqlite3_dbfile_tables_schema.sql`
 
-💡 Make sure its the `a0_homeassistant_custom_tables.sql` file in the output folder you edit, this file will create the Tables for the data set.
+💡 Make sure its the `a0_homeassistant_schema_43_tables.sql` file in the output folder you edit, this file will create the Tables for the data set.
 
 💡 Dont have `sqlite3_dbfile_tables_schema.sql` in output folder it stays in `ha2mariadb` folder (we dont want to import that file)
 
-# Import remote to homeassistant
+# Import remote to home assistant
 
 💡 This will `import` all .sql files in the `output` folder and move successful imported files to `successful` folder.
 
-Now import the files to our homeassistant mariaDB (DB name: homeassistant user: homeassistant)
+Now import the files to our home assistant mariaDB (DB name: homeassistant user: homeassistant)
 ```
 chmod +x sql_import_remote.sh
 ```
@@ -82,7 +73,11 @@ chmod +x sql_import_remote.sh
 ```
 It will promt for PASSWORD to the mariaDB (DB name: `homeassistant` user: `homeassistant`)
 
-When finish importing the tables and data files, then we need to copy `z9_grep_mysql_importme_last.sql` from `ha2mariadb` to the `output` folder and edit the `12 numbers` to match the one shown when press `Y` after import is finish.
+When finish importing the tables and data files, then we need to copy `a0_homeassistant_schema_43_tables.sql` from `ha2mariadb` to the `output` folder and edit the `12 numbers` to match the one shown when press `Y` after import is finish.
+
+
+![Skærmbillede 2024-04-17 212741](https://github.com/JacobsenKim/ha2mariadb/assets/157890151/d3b4d577-7d3c-45b8-8db3-b94ea7a2c216)
+
 
 `Save the file` and make the last import.
 
