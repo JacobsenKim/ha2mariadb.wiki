@@ -11,10 +11,18 @@ sudo apt update -y
 ```
 sudo apt install sqlite3 -y
 ```
+If you want to remove sqlite3 after the merge you can do it like this:
+
+sudo apt remove --purge sqlite3 -y
+
 # 💡 If you dont have `mariadb-client` then you need to install it
 ```
 sudo apt install mariadb-client -y
 ```
+If you want to remove mariadb-client after the merge you can do it like this:
+
+sudo apt remove --purge mariadb-client -y
+
 
 # 💡 Get the latest script:
 
