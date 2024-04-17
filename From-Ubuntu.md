@@ -26,9 +26,18 @@ sudo apt remove --purge mariadb-client -y
 
 # 💡 Get the latest script:
 
+.zip (main.zip)
+
 ```
 wget https://github.com/JacobsenKim/ha2mariadb/archive/refs/heads/main.zip && unzip main.zip && rm main.zip && mv ./ha2mariadb-main/ha2mariadb ./ha2mariadb && cd ./ha2mariadb
 ```
+💡 Or if you prefer .tar (main.tar.gz)
+
+```
+wget https://github.com/JacobsenKim/ha2mariadb/archive/refs/heads/main.tar.gz && tar -xzvf main.tar.gz && rm main.tar.gz && mv ./ha2mariadb-main/ha2mariadb ./ha2mariadb && cd ./ha2mariadb
+
+```
+
 - Make backup of homeassistant and save the file to `~/ha2mariadb/` folder 
 
 - Unpack `home-assistant_v2.db` file to this `~/ha2mariadb/` folder, then from the same folder:
