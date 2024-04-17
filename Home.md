@@ -2,6 +2,9 @@
 
 Welcome to the ha2mariadb wiki!
 
+Update to work with the new schema version 43 - 2024-04-17
+
+
 # 💡💡This need to wipe all data in mariaDB to work💡💡
 
 So if you have run on mariaDB for some time and want to merge some old sqlight3 DB and at the same time keep the data you have in mariadb, **this wont work**.
