@@ -31,6 +31,6 @@ We can now move to linux, i used
 
 💡 mariadb-client cant download to Ubuntu Live-DVD so one cant use Live-DVD.
 
-# Windows and mac:
-
-💡 If you know how to do the last part on Windows and/or mac, fell free to drop a guide in the [Discussions](https://github.com/JacobsenKim/ha2mariadb/discussions/categories/ideas), and i will update the Wiki
+# Windows:
+If you dont have a machine with Linux, its possible to run Ubuntu in Windows.
+[Ubuntu on Windows](https://ubuntu.com/desktop/wsl)
