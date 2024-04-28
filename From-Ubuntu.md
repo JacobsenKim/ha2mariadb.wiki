@@ -90,7 +90,7 @@ chmod +x sql_import_remote.sh
 ```
 It will promt for PASSWORD to the mariaDB (DB name: `homeassistant` user: `homeassistant`)
 
-When finish importing the tables and data files, then we need to copy `a0_homeassistant_schema_43_tables.sql` from `ha2mariadb` to the `output` folder and edit the `12 numbers` to match the one shown when press `Y` after import is finish.
+When finish importing the tables and data files, then we need to copy `z9_grep_mysql_importme_last_43.sql` from `ha2mariadb` to the `output` folder and edit the `12 numbers` to match the one shown when press `Y` after import is finish.
 
 
 ![Skærmbillede 2024-04-17 212741](https://github.com/JacobsenKim/ha2mariadb/assets/157890151/d3b4d577-7d3c-45b8-8db3-b94ea7a2c216)
