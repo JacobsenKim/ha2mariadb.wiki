@@ -25,9 +25,9 @@ Go to phpmyadmin and make sure there is no data in the homeassistant DB
 
 ![Skærmbillede fra 2024-03-07 00-41-04](https://github.com/JacobsenKim/ha2mariadb/assets/157890151/08ea4d9b-5d9d-4f33-a097-22904be35706)
 
-We can now move to linux, i used
+We can now move to linux, i use
 
-# [Ubuntu](https://github.com/JacobsenKim/ha2mariadb/wiki/From-Ubuntu):
+# [Ubuntu](https://github.com/JacobsenKim/ha2mariadb/wiki/From-Ubuntu): 📌 
 
 💡 mariadb-client cant download to Ubuntu Live-DVD so one cant use Live-DVD.
 
